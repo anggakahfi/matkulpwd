@@ -28,7 +28,7 @@ include "connection.php";
   <div id="daftar-mk" class="mt-3"></div>
 
   <nav class="navbar mt-5" style="background-color: #e3f2fd;">
-    <h5 class="ms-3 mt-1">Matakuliah yang Diambil (NIM: 2300018427)</h5>
+    <h5 class="ms-3 mt-1">Matakuliah yang Diambil</h5>
   </nav>
 
   <div id="mk-diambil" class="mt-3"></div>
@@ -67,3 +67,4 @@ $(document).ready(function() {
 
 </body>
 </html>
+
